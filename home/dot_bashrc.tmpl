@@ -155,18 +155,16 @@ gofind () {
     | xargs -r aretext
 }
 
-# stickshift
-if command -v stickshift >/dev/null 2>&1; then
-    export STICKSHIFT_MODEL_NAME=z-ai/glm-5.3-flash
-    export STICKSHIFT_EFFORT=low
-    export STICKSHIFT_REVIEW_MODEL_NAME=z-ai/glm-5.3
-    export STICKSHIFT_REVIEW_EFFORT=high
+# quickshift
+if command -v quickshift >/dev/null 2>&1; then
+    export QUICKSHIFT_MODEL_NAME=z-ai/glm-5.3-flash
+    export QUICKSHIFT_EFFORT=low
+    export QUICKSHIFT_REVIEW_MODEL_NAME=z-ai/glm-5.3
+    export QUICKSHIFT_REVIEW_EFFORT=high
 
-    eval "$(stickshift completion bash)"
-    alias st='stickshift'
-    complete -o default -F __start_stickshift st
-    alias sti='stickshift implement'
-    alias sta='stickshift analyze'
+    eval "$(quickshift completion bash)"
+    alias q='quickshift'
+    complete -o default -F __start_quickshift q
 fi
 
 # devlog
