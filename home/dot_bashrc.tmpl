@@ -157,9 +157,9 @@ gofind () {
 
 # quickshift
 if command -v quickshift >/dev/null 2>&1; then
-    export QUICKSHIFT_MODEL_NAME=openai/gpt-6-luna
+    export QUICKSHIFT_MODEL_NAME=deepseek/deepseek-v4.1-flash-1214
     export QUICKSHIFT_EFFORT=low
-    export QUICKSHIFT_REVIEW_MODEL_NAME=openai/gpt-6.2-sol
+    export QUICKSHIFT_ANALYZE_EFFORT=medium
     export QUICKSHIFT_REVIEW_EFFORT=high
 
     eval "$(quickshift completion bash)"
