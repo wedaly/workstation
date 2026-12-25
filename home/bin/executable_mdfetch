@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+usage() { echo "Usage: ${0##*/} URL" >&2; exit 1; }
+[[ $# -ge 1 ]] || usage
+url="$1"
+
+curl -sSL "$url" | pandoc -f html-native_divs-native_spans -t gfm --wrap=none
